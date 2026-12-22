@@ -1,19 +1,31 @@
-# 💫 About Me:
-## 👋 About Me<br><br>I'm a Data Science student passionate about data, machine learning, and building practical solutions with Python.<br><br>- 🎓 3rd-year Data Science student<br><br>- 📊 Experienced with Data Analysis, EDA, Statistics & Data Preprocessing<br><br>- 🤖 Building Machine Learning models and learning how to improve their performance<br><br>- 🐍 Working with Python, Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn<br><br>- 🗄️ Comfortable with SQL and working with real-world datasets<br><br>- 🚗 Currently building end-to-end Machine Learning projects, including a Car Price Prediction project<br><br>- 🧠 Continuously expanding my knowledge toward AI and advanced Machine Learning<br><br>- 🚀 Learning by building, experimenting, and solving real-world problems
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=med-rhaled"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=med-rhaled&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208726963%3Fu%3Dd1f85c7865072b2ffc48ea030aa75264ea8b9672%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=med-rhaled&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208726963%3Fu%3Dd1f85c7865072b2ffc48ea030aa75264ea8b9672%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Med Rhaled's projects" />
+</picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=med-rhaled&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=med-rhaled&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/med-rhaled) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/ClassThin1702) 
+<a href="https://github.com/med-rhaled">GitHub</a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Med-Rhaled&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Med-Rhaled&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Med-Rhaled&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=med-rhaled&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=med-rhaled&mode=dark&v=2026-11-11" width="100%" alt="About Med Rhaled: Data science and machine learning" />
+</picture>
 
----
-[![](https://komarev.com/ghpvc/?username=Med-Rhaled&icon=8&color=10)](https://visitcount.itsvg.in)
+### Up close
+
+<a href="https://github.com/Med-Rhaled/Electric_Grid_Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=0&r=Electric_Grid_Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=0&r=Electric_Grid_Project&mode=dark&v=2026-11-11" width="49%" alt="Electric_Grid_Project: Classification project of Electric grid stability" /></picture></a> <a href="https://github.com/Med-Rhaled/Adult-Income-Classification"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=1&r=Adult-Income-Classification&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=1&r=Adult-Income-Classification&mode=dark&v=2026-11-11" width="49%" alt="Adult-Income-Classification: Classification project of annual adult income." /></picture></a>
+<a href="https://github.com/Med-Rhaled/Med-Rhaled"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=2&r=Med-Rhaled&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=2&r=Med-Rhaled&mode=dark&v=2026-11-11" width="49%" alt="Med-Rhaled: " /></picture></a> <a href="https://github.com/Med-Rhaled/Car-Price-Prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=3&r=Car-Price-Prediction&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=med-rhaled&i=3&r=Car-Price-Prediction&mode=dark&v=2026-11-11" width="49%" alt="Car-Price-Prediction: A machine learning project of predicting car prices" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=med-rhaled&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=med-rhaled&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=med-rhaled">GitSkins</a></sub>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
